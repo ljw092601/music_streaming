@@ -1,0 +1,36 @@
+.music-list-container {
+    margin-top: 20px;
+  }
+  
+  .music-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .music-item {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+  }
+  
+  .album-cover {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    margin-right: 20px;
+  }
+  
+  .song-details {
+    flex: 1;
+  }
+  
+  .song-title {
+    margin: 0;
+  }
+  
+  .artist {
+    margin: 5px 0;
+    color: #666;
+  }
+  
